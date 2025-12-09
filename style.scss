@@ -1,0 +1,283 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: azure;
+    font-family: 'Montserrat';
+    color: black;
+    box-sizing: border-box;
+}
+
+@mixin header {
+    background-color: white;
+    box-shadow: 0px 20px 59px -24px rgba(0, 0, 0, 0.33);
+    position: fixed;
+    z-index: 99999999999;
+    width: 100vw;
+    height: 8vh
+}
+
+@mixin navbar {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px auto;
+    margin: 18px auto;
+    font-size: 18px;
+    font-weight: bold;
+
+    #home {
+        text-decoration: underline;
+    }
+
+    a {
+        text-decoration: none;
+        color: black;
+    }
+
+    a:hover {
+        transform: scale(1.01);
+        text-decoration: underline;
+        transition: 0.2s ease-in-out;
+    }
+}
+
+@mixin services{
+    h1 {
+            font-size: 30px;
+            letter-spacing: -1px;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        border: none;
+        border-radius: 10px;
+        background-color: aliceblue;
+        width: 30%;
+        height: 50vh;
+        box-shadow: 7px 11px 23px -7px rgba(0, 0, 0, 0.31);
+
+        p {
+            font-size: 16px;
+            padding: 10px;
+            margin: 10px;
+            font-weight: 500;
+            line-height: 30px;
+        }
+    }
+
+
+header {
+    @include header()
+}
+
+nav {
+    @include navbar()
+}
+
+
+main {
+    background-color: white;
+    height: 100vh;
+    width: 99vw;
+}
+
+.bigsection {
+    background-color: white;
+    height: 50vh;
+    width: 70vw;
+    position: relative;
+    top: 58px;
+    border: none;
+    border-radius: 10px;
+
+    h1 {
+        font-size: 80px;
+        display: flex;
+        justify-content: center;
+        position: relative;
+        top: 50%;
+    }
+
+    p {
+        display: flex;
+        justify-content: center;
+        font-size: 13px;
+        position: absolute;
+        top: 80%;
+        width: 70vw;
+
+    }
+}
+
+.sectiondiv {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 1px;
+}
+
+.textsection {
+    background-color: white;
+    width: 99vw;
+    height: 50vh;
+    position: relative;
+    top: 128px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    gap: 10px;
+
+    .whatweoffer {
+        h1 {
+            font-size: 30px;
+            letter-spacing: -1px;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        border: none;
+        border-radius: 10px;
+        background-color: aliceblue;
+        width: 30%;
+        height: 50vh;
+        box-shadow: 7px 11px 23px -7px rgba(0, 0, 0, 0.31);
+
+        p {
+            font-size: 16px;
+            padding: 10px;
+            margin: 10px;
+            font-weight: 500;
+            line-height: 30px;
+        }
+    }
+}
+
+.whatweoffer:hover {
+    transform: scale(1.01);
+    transition: 0.1s ease;
+}
+
+.weare:hover {
+    transform: scale(1.01);
+    transition: 0.1s ease;
+}
+
+.wewant:hover {
+    transform: scale(1.01);
+    transition: 0.1s ease;
+}
+
+.weare {
+    h1 {
+        font-size: 30px;
+        letter-spacing: -1px;
+        padding: 10px;
+        margin: 10px;
+    }
+
+    border: none;
+    border-radius: 10px;
+    background-color: aliceblue;
+    width: 30%;
+    height: 50vh;
+    box-shadow: 7px 11px 23px -7px rgba(0, 0, 0, 0.31);
+
+    p {
+        font-size: 16px;
+        padding: 10px;
+        margin: 10px;
+        font-weight: 500;
+        line-height: 30px;
+    }
+}
+
+.wewant {
+    h1 {
+        font-size: 30px;
+        letter-spacing: -1px;
+        padding: 10px;
+        margin: 10px;
+    }
+
+    border: none;
+    border-radius: 10px;
+    background-color: aliceblue;
+    width: 30%;
+    height: 50vh;
+    box-shadow: 7px 11px 23px -7px rgba(0, 0, 0, 0.31);
+
+    p {
+        font-size: 16px;
+        padding: 10px;
+        margin: 10px;
+        font-weight: 500;
+        line-height: 30px;
+    }
+}
+
+.text1 {
+    font-size: 25px;
+    position: relative;
+    top: 152px;
+    padding: 10px;
+    margin: 10px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.services-section {
+    width: 99vw;
+    height: 100vh;
+
+    .text1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        top: 50%;
+        right: -33%;
+        border: 2px solid black;
+        border-radius: 10px;
+        width: 30%;
+        height: 8vh;
+        cursor: pointer;
+        text-decoration: none;
+        color: black;
+    }
+    a{
+        text-decoration: none;
+        color: black;
+    }
+
+    .text1:hover {
+        transform: scale(1.02);
+        background-color: lightgrey;
+        transition: 0.2s ease-in-out;
+    }
+
+    .text1:active {
+        transform: scale(1.1);
+        background-color: lightgrey;
+    }
+}
+
+.service1{
+    @include services()
+}
+.service2{
+    @include services()
+}
+.service3{
+    @include services()
+}
+.service4{
+    @include services()
+}
+.textsection{
+    padding: 10px;
+    margin: 10px;
+    width: 99vw;
+}
